@@ -5,7 +5,7 @@
   status: review
   badge: "Under Review"
   figure:
-  keywords: [CAV platooning, mixed traffic, finite-state machine, microsimulation]
+  keywords: [connected and autonomous vehicle, platooning, dedicated lane, car-following model, microscopic simulation]
 
 - title: "Assessing the Impact of Autonomous Vehicle Reversible Lane on Motorway: A Traffic Microsimulation Study"
   authors: "<b>Zhou, W.</b>, Formosa, N., Mathewson, J., Quddus, M."
@@ -13,7 +13,7 @@
   status: review
   badge: "Under Review"
   figure:
-  keywords: [autonomous vehicles, reversible lane, lane management, microsimulation]
+  keywords: [autonomous vehicles, lane management, dedicated lane, reversible lane, strategic road network]
 
 - title: "Evaluation of Automatic Emergency Braking Systems in Two-Wheeler Crash Scenarios"
   authors: "<b>Zhou, W.</b>, Wang, X."
@@ -24,7 +24,7 @@
   year: 2023
   figure:
   link: "https://doi.org/10.1177/03611981231158637"
-  keywords: [automatic emergency braking, two-wheeler crashes, crash scenarios, simulation]
+  keywords: [China In-depth Accident Study, two-wheeler crashes, crash scenarios, automatic emergency braking, simulation]
 
 - title: "Developing an improved automatic preventive braking system based on safety-critical car-following events from naturalistic driving study data"
   authors: "<b>Zhou, W.</b>, Wang, X., Glaser, Y., Wu, X., Xu, X."
@@ -35,7 +35,7 @@
   year: 2022
   figure:
   link: "https://doi.org/10.1016/j.aap.2022.106834"
-  keywords: [automatic preventive braking, car-following, naturalistic driving study, safety-critical event]
+  keywords: [automatic preventive braking, automatic emergency braking, car-following scenario, naturalistic driving study, safety-critical event]
 
 - title: "Calibrating and Comparing Autonomous Braking Systems in Motorized-to-Non-Motorized-Vehicle Conflict Scenarios"
   authors: "<b>Zhou, W.</b>, Wang, X."
@@ -57,8 +57,8 @@
   venue: "European Transport Research Review"
   year: 2026
   figure:
-  link: "https://doi.org/10.1186/s12544-026-00811-7"
-  keywords: [dynamic lane management, reversible lane, event traffic, congestion]
+  link: "https://www.researchgate.net/publication/410785330_Operational_impacts_of_dynamic_lane_management_on_event-induced_traffic_congestion_evidence_from_Greater_Manchester_UK"
+  keywords: [planned special events, dynamic lane management, traffic managemenT]
 
 - title: "HCI Research and Innovation in China: A 10-Year Perspective"
   authors: "Shi, Y., Yi, X., Liang, C., ..., <b>Zhou, W.</b>, ..., Du, F."
@@ -69,7 +69,7 @@
   year: 2024
   figure:
   link: "https://doi.org/10.1080/10447318.2024.2323858"
-  keywords: [human-computer interaction, China, review]
+  keywords: [human-computer interaction, research and innovation, survey, China]
 
 - title: "Influence of familiarity with traffic regulations on delivery riders' e-bike crashes and helmet use: Two mediator ordered logit models"
   authors: "Wang, X., Chen, J., Quddus, M., <b>Zhou, W.</b>, Shen, M."
@@ -80,4 +80,4 @@
   year: 2021
   figure:
   link: "https://doi.org/10.1016/j.aap.2021.106277"
-  keywords: [e-bike, crash occurrence, helmet use, ordered logit model]
+  keywords: [e-bike, crash occurrence, helmet use, mediating effect, ordered logit model]
