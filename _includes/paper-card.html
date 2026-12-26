@@ -1,0 +1,18 @@
+<div class="paper">
+  <div class="paper__cover{% unless paper.figure %} paper__cover--empty{% endunless %}">
+    {% if paper.figure %}<img src="{{ paper.figure }}" alt="Figure from: {{ paper.title | escape }}">{% endif %}
+    <span class="paper__badge paper__badge--{{ paper.status }}">{{ paper.badge }}</span>
+  </div>
+  <div class="paper__body">
+    <h3 class="paper__title">{{ paper.title }}</h3>
+    <p class="paper__authors">{{ paper.authors }}</p>
+    {% if paper.venue %}<p class="paper__venue"><span>{{ paper.venue }}</span> ({{ paper.year }})</p>{% endif %}
+    {% if paper.link or paper.pdf %}
+    <p class="paper__links">
+      {% if paper.link %}<a href="{{ paper.link }}" target="_blank" rel="noopener">[Paper]</a>{% endif %}
+      {% if paper.pdf %}<a href="{{ paper.pdf }}" target="_blank" rel="noopener">[PDF]</a>{% endif %}
+    </p>
+    {% endif %}
+    <p class="paper__tags">{% for keyword in paper.keywords %}<span># {{ keyword }}</span>{% endfor %}</p>
+  </div>
+</div>
