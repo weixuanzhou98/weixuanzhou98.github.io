@@ -1,0 +1,87 @@
+# ---------- First author ----------
+- title: "Developing a Full-cycle CAV Platooning Methodology for Mixed Traffic on a UK Motorway"
+  authors: "<b>Zhou, W.</b>, Formosa, N., Mathewson, J., Quddus, M."
+  role: first
+  status: review
+  badge: "Under Review"
+  figure:
+  keywords: [CAV platooning, mixed traffic, finite-state machine, microsimulation]
+
+- title: "Assessing the Impact of Autonomous Vehicle Reversible Lane on Motorway: A Traffic Microsimulation Study"
+  authors: "<b>Zhou, W.</b>, Formosa, N., Mathewson, J., Quddus, M."
+  role: first
+  status: review
+  badge: "Under Review"
+  figure:
+  keywords: [autonomous vehicles, reversible lane, lane management, microsimulation]
+
+- title: "Evaluation of Automatic Emergency Braking Systems in Two-Wheeler Crash Scenarios"
+  authors: "<b>Zhou, W.</b>, Wang, X."
+  role: first
+  status: published
+  badge: "TRR"
+  venue: "Transportation Research Record"
+  year: 2023
+  figure:
+  link: "https://doi.org/10.1177/03611981231158637"
+  pdf: "/files/TRR2023.pdf"
+  keywords: [automatic emergency braking, two-wheeler crashes, crash scenarios, simulation]
+
+- title: "Developing an improved automatic preventive braking system based on safety-critical car-following events from naturalistic driving study data"
+  authors: "<b>Zhou, W.</b>, Wang, X., Glaser, Y., Wu, X., Xu, X."
+  role: first
+  status: published
+  badge: "AAP"
+  venue: "Accident Analysis & Prevention"
+  year: 2022
+  figure:
+  link: "https://doi.org/10.1016/j.aap.2022.106834"
+  pdf: "/files/AAP2022.pdf"
+  keywords: [automatic preventive braking, car-following, naturalistic driving study, safety-critical event]
+
+- title: "Calibrating and Comparing Autonomous Braking Systems in Motorized-to-Non-Motorized-Vehicle Conflict Scenarios"
+  authors: "<b>Zhou, W.</b>, Wang, X."
+  role: first
+  status: published
+  badge: "IEEE T-ITS"
+  venue: "IEEE Transactions on Intelligent Transportation Systems"
+  year: 2022
+  figure:
+  link: "https://doi.org/10.1109/TITS.2022.3170978"
+  pdf: "/files/IEEE2022.pdf"
+  keywords: [automatic preventive braking, autonomous emergency braking, non-motorized vehicles, safety-critical event]
+
+# ---------- Co-author (hidden under "Show more") ----------
+- title: "Operational impacts of dynamic lane management on event-induced traffic congestion: evidence from Greater Manchester, UK"
+  authors: "Feng, Y., Qiu, J., Camarcat, L., <b>Zhou, W.</b>, Barnett, L., Michalaki, P., ..., Quddus, M."
+  role: coauthor
+  status: published
+  badge: "ETRR"
+  venue: "European Transport Research Review"
+  year: 2026
+  figure:
+  link: "https://doi.org/10.1186/s12544-026-00811-7"
+  keywords: [dynamic lane management, reversible lane, event traffic, congestion]
+
+- title: "HCI Research and Innovation in China: A 10-Year Perspective"
+  authors: "Shi, Y., Yi, X., Liang, C., ..., <b>Zhou, W.</b>, ..., Du, F."
+  role: coauthor
+  status: published
+  badge: "IJHCI"
+  venue: "International Journal of Human–Computer Interaction"
+  year: 2024
+  figure:
+  link: "https://doi.org/10.1080/10447318.2024.2323858"
+  keywords: [human-computer interaction, China, review]
+
+- title: "Influence of familiarity with traffic regulations on delivery riders' e-bike crashes and helmet use: Two mediator ordered logit models"
+  authors: "Wang, X., Chen, J., Quddus, M., <b>Zhou, W.</b>, Shen, M."
+  role: coauthor
+  status: published
+  badge: "AAP"
+  venue: "Accident Analysis & Prevention"
+  year: 2021
+  figure:
+  link: "https://doi.org/10.1016/j.aap.2021.106277"
+  pdf: "/files/AAP2021.pdf"
+  keywords: [e-bike, crash occurrence, helmet use, ordered logit model]
