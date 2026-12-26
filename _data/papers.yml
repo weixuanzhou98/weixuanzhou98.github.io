@@ -12,7 +12,7 @@
   role: first
   status: review
   badge: "Under Review"
-  figure: 
+  video: /images/research/reversible_lane_video.mp4
   keywords: [autonomous vehicles, lane management, dedicated lane, reversible lane, strategic road network]
 
 - title: "Evaluation of Automatic Emergency Braking Systems in Two-Wheeler Crash Scenarios"
