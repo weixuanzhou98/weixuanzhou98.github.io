@@ -4,7 +4,7 @@
   role: first
   status: review
   badge: "Under Review"
-  figure: /images/research/IEEE2026.png
+  figure: 
   keywords: [connected and autonomous vehicle, platooning, dedicated lane, car-following model, microscopic simulation]
 
 - title: "Assessing the Impact of Autonomous Vehicle Reversible Lane on Motorway: A Traffic Microsimulation Study"
@@ -12,7 +12,7 @@
   role: first
   status: review
   badge: "Under Review"
-  figure: /images/research/TRIP_2025.png
+  figure: 
   keywords: [autonomous vehicles, lane management, dedicated lane, reversible lane, strategic road network]
 
 - title: "Evaluation of Automatic Emergency Braking Systems in Two-Wheeler Crash Scenarios"
