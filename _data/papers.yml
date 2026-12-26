@@ -24,7 +24,6 @@
   year: 2023
   figure:
   link: "https://doi.org/10.1177/03611981231158637"
-  pdf: "/files/TRR2023.pdf"
   keywords: [automatic emergency braking, two-wheeler crashes, crash scenarios, simulation]
 
 - title: "Developing an improved automatic preventive braking system based on safety-critical car-following events from naturalistic driving study data"
@@ -36,7 +35,6 @@
   year: 2022
   figure:
   link: "https://doi.org/10.1016/j.aap.2022.106834"
-  pdf: "/files/AAP2022.pdf"
   keywords: [automatic preventive braking, car-following, naturalistic driving study, safety-critical event]
 
 - title: "Calibrating and Comparing Autonomous Braking Systems in Motorized-to-Non-Motorized-Vehicle Conflict Scenarios"
@@ -48,7 +46,6 @@
   year: 2022
   figure:
   link: "https://doi.org/10.1109/TITS.2022.3170978"
-  pdf: "/files/IEEE2022.pdf"
   keywords: [automatic preventive braking, autonomous emergency braking, non-motorized vehicles, safety-critical event]
 
 # ---------- Co-author (hidden under "Show more") ----------
@@ -83,5 +80,4 @@
   year: 2021
   figure:
   link: "https://doi.org/10.1016/j.aap.2021.106277"
-  pdf: "/files/AAP2021.pdf"
   keywords: [e-bike, crash occurrence, helmet use, ordered logit model]
