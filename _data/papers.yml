@@ -4,7 +4,7 @@
   role: first
   status: review
   badge: "Under Review"
-  figure:
+  figure: /images/research/IEEE2026.png
   keywords: [connected and autonomous vehicle, platooning, dedicated lane, car-following model, microscopic simulation]
 
 - title: "Assessing the Impact of Autonomous Vehicle Reversible Lane on Motorway: A Traffic Microsimulation Study"
@@ -12,7 +12,7 @@
   role: first
   status: review
   badge: "Under Review"
-  figure:
+  figure: /images/research/TRIP_2025.png
   keywords: [autonomous vehicles, lane management, dedicated lane, reversible lane, strategic road network]
 
 - title: "Evaluation of Automatic Emergency Braking Systems in Two-Wheeler Crash Scenarios"
@@ -22,7 +22,7 @@
   badge: "TRR"
   venue: "Transportation Research Record"
   year: 2023
-  figure:
+  figure: /images/research/TRR2023.png
   link: "https://doi.org/10.1177/03611981231158637"
   keywords: [China In-depth Accident Study, two-wheeler crashes, crash scenarios, automatic emergency braking, simulation]
 
@@ -33,7 +33,7 @@
   badge: "AAP"
   venue: "Accident Analysis & Prevention"
   year: 2022
-  figure:
+  figure: /images/research/AAP2022.png
   link: "https://doi.org/10.1016/j.aap.2022.106834"
   keywords: [automatic preventive braking, automatic emergency braking, car-following scenario, naturalistic driving study, safety-critical event]
 
@@ -44,7 +44,7 @@
   badge: "IEEE T-ITS"
   venue: "IEEE Transactions on Intelligent Transportation Systems"
   year: 2022
-  figure:
+  figure: /images/research/IEEE2022.png
   link: "https://doi.org/10.1109/TITS.2022.3170978"
   keywords: [automatic preventive braking, autonomous emergency braking, non-motorized vehicles, safety-critical event]
 
@@ -56,7 +56,7 @@
   badge: "ETRR"
   venue: "European Transport Research Review"
   year: 2026
-  figure:
+  figure: /images/research/ETRR2026.png
   link: "https://www.researchgate.net/publication/410785330_Operational_impacts_of_dynamic_lane_management_on_event-induced_traffic_congestion_evidence_from_Greater_Manchester_UK"
   keywords: [planned special events, dynamic lane management, traffic managemenT]
 
@@ -67,7 +67,7 @@
   badge: "IJHCI"
   venue: "International Journal of Human–Computer Interaction"
   year: 2024
-  figure:
+  figure: /images/research/HCI2024.png
   link: "https://doi.org/10.1080/10447318.2024.2323858"
   keywords: [human-computer interaction, research and innovation, survey, China]
 
@@ -78,6 +78,6 @@
   badge: "AAP"
   venue: "Accident Analysis & Prevention"
   year: 2021
-  figure:
+  figure: /images/research/AAP2021.png
   link: "https://doi.org/10.1016/j.aap.2021.106277"
   keywords: [e-bike, crash occurrence, helmet use, mediating effect, ordered logit model]
