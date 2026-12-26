@@ -1,62 +1,23 @@
 ---
 layout: archive
-title: "Publications"
+title: "Research"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
 
-{% include base_path %}
+<h2>Selected Publications</h2>
+{% assign first_author = site.data.papers | where: "role", "first" %}
+{% for paper in first_author %}
+  {% include paper-card.html %}
+{% endfor %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
+<details class="paper-more">
+  <summary><span class="paper-more__show">Show more</span><span class="paper-more__hide">Show less</span></summary>
+  {% assign coauthored = site.data.papers | where: "role", "coauthor" %}
+  {% for paper in coauthored %}
+    {% include paper-card.html %}
   {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-<!-- Ongoing Research Section -->
-<h2>Ongoing Research</h2>
-<hr />
-
-<div class="archive__item">
-  <h3 class="archive__item-title">
-    Developing a full-cycle CAV platooning methodology for mixed traffic on motorway
-  </h3>
-
-  <p>
-    Developing a finite-state machine (FSM) based Full-Cycle Platooning Framework (FCPF) that models the continuous lifecycle of CAV platoons, 
-    specifically leveraging platoon formation and dissolution algorithms. The framework was implemented in SUMO using PLEXE extension, and 
-    adopted empirically calibrated IDM model for CAV behaviour modelling.
-    [currently under review at IEEE T-ITS]
-  </p>
-</div>
-
-<div class="archive__item">
-  <h3 class="archive__item-title">
-    Robust Cooperative Adaptive Cruise Control with delay compensation and smooth switching at communication interruption
-  </h3>
-
-  <p>
-    Developing a communication delay compensation method for CACC. Investigating the smooth and stable switch control between CACC 
-    and ACC at communication interruption.
-  </p>
-</div>
+</details>
 
