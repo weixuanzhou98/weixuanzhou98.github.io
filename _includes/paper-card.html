@@ -1,6 +1,7 @@
 <div class="paper">
-  <div class="paper__cover{% unless paper.figure %} paper__cover--empty{% endunless %}">
-    {% if paper.figure %}<img src="{{ paper.figure }}" alt="Figure from: {{ paper.title | escape }}">{% endif %}
+  <div class="paper__cover{% unless paper.figure or paper.video %} paper__cover--empty{% endunless %}">
+    {% if paper.video %}<video src="{{ paper.video }}" autoplay loop muted playsinline controls aria-label="Simulation video: {{ paper.title | escape }}"></video>
+    {% elsif paper.figure %}<img src="{{ paper.figure }}" alt="Figure from: {{ paper.title | escape }}">{% endif %}
     <span class="paper__badge paper__badge--{{ paper.status }}">{{ paper.badge }}</span>
   </div>
   <div class="paper__body">
