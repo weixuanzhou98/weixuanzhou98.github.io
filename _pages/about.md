@@ -37,7 +37,7 @@ Before joining Imperial, I received my master's degree from [Tongji University](
 
 {% for item in site.data.experience.work %}{% include experience-item.html %}{% endfor %}
 
-<div style="text-align: center; margin-top: 3em;">
+<!-- <div style="text-align: center; margin-top: 3em;">
   <a href="https://info.flagcounter.com/ctju"><img src="https://s05.flagcounter.com/map/ctju/size_s/txt_000000/border_CCCCCC/pageviews_1/viewers_0/flags_0/" alt="Flag Counter" border="0"></a>
-</div>
+</div> -->
 
