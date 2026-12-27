@@ -1,0 +1,28 @@
+education:
+  - title: "PhD Candidate in Civil and Environmental Engineering"
+    place: "Imperial College London, UK"
+    dates: "Jan 2024 – Present"
+    detail: "Supervisor: Prof. Mohammed Quddus. Co-funded by National Highways and Imperial College London."
+    logo: /images/logos/logo_imperial.jpeg
+
+  - title: "MEng in Transportation Engineering"
+    place: "Tongji University, Shanghai, China"
+    dates: "Sep 2020 – Jun 2023"
+    detail: "Supervisor: Prof. Xuesong Wang. Outstanding Master's Thesis Award."
+    logo: /images/logos/logo_tongji.png
+
+  - title: "BEng in Transportation Engineering"
+    place: "Tongji University, Shanghai, China"
+    dates: "Sep 2016 – Jun 2020"
+    logo: /images/logos/logo_tongji.png
+
+work:
+  - title: "Associate Active Safety Analysis Engineer"
+    place: "Tesla, Shanghai, China"
+    dates: "Jul 2023 – Dec 2023"
+    logo: /images/logos/logo_tesla.png
+
+  - title: "Safety Intern"
+    place: "Tesla, Shanghai, China"
+    dates: "Jul 2022 – Nov 2022"
+    logo: /images/logos/logo_tesla.png
