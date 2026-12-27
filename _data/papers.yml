@@ -1,6 +1,6 @@
 # ---------- First author ----------
 - title: "Developing a Full-cycle CAV Platooning Methodology for Mixed Traffic on a UK Motorway"
-  authors: "<b>Zhou, W.</b>, Formosa, N., Mathewson, J., Quddus, M."
+  authors: "<b>Zhou, W.*</b>, Formosa, N., Mathewson, J., Quddus, M."
   role: first
   status: review
   badge: "Under Review"
@@ -8,7 +8,7 @@
   keywords: [connected and autonomous vehicle, platooning, dedicated lane, car-following model, microscopic simulation]
 
 - title: "Assessing the Impact of Autonomous Vehicle Reversible Lane on Motorway: A Traffic Microsimulation Study"
-  authors: "<b>Zhou, W.</b>, Formosa, N., Mathewson, J., Quddus, M."
+  authors: "<b>Zhou, W.*</b>, Formosa, N., Mathewson, J., Quddus, M."
   role: first
   status: review
   badge: "Under Review"
@@ -16,7 +16,7 @@
   keywords: [autonomous vehicles, lane management, dedicated lane, reversible lane, strategic road network]
 
 - title: "Evaluation of Automatic Emergency Braking Systems in Two-Wheeler Crash Scenarios"
-  authors: "<b>Zhou, W.</b>, Wang, X."
+  authors: "<b>Zhou, W.</b>, Wang, X.*"
   role: first
   status: published
   badge: "TRR"
@@ -27,7 +27,7 @@
   keywords: [China In-depth Accident Study, two-wheeler crashes, crash scenarios, automatic emergency braking, simulation]
 
 - title: "Developing an improved automatic preventive braking system based on safety-critical car-following events from naturalistic driving study data"
-  authors: "<b>Zhou, W.</b>, Wang, X., Glaser, Y., Wu, X., Xu, X."
+  authors: "<b>Zhou, W.</b>, Wang, X.*, Glaser, Y., Wu, X., Xu, X."
   role: first
   status: published
   badge: "AAP"
@@ -38,7 +38,7 @@
   keywords: [automatic preventive braking, automatic emergency braking, car-following scenario, naturalistic driving study, safety-critical event]
 
 - title: "Calibrating and Comparing Autonomous Braking Systems in Motorized-to-Non-Motorized-Vehicle Conflict Scenarios"
-  authors: "<b>Zhou, W.</b>, Wang, X."
+  authors: "<b>Zhou, W.</b>, Wang, X.*"
   role: first
   status: published
   badge: "IEEE T-ITS"
@@ -50,7 +50,7 @@
 
 # ---------- Co-author (hidden under "Show more") ----------
 - title: "Operational impacts of dynamic lane management on event-induced traffic congestion: evidence from Greater Manchester, UK"
-  authors: "Feng, Y., Qiu, J., Camarcat, L., <b>Zhou, W.</b>, Barnett, L., Michalaki, P., ..., Quddus, M."
+  authors: "Feng, Y.*, Qiu, J., Camarcat, L., <b>Zhou, W.</b>, Barnett, L., Michalaki, P., ..., Quddus, M."
   role: coauthor
   status: published
   badge: "ETRR"
@@ -61,7 +61,7 @@
   keywords: [planned special events, dynamic lane management, traffic managemenT]
 
 - title: "HCI Research and Innovation in China: A 10-Year Perspective"
-  authors: "Shi, Y., Yi, X., Liang, C., ..., <b>Zhou, W.</b>, ..., Du, F."
+  authors: "Shi, Y., Yi, X., Liang, C., ..., <b>Zhou, W.</b>, ..., Du, F.*"
   role: coauthor
   status: published
   badge: "IJHCI"
@@ -72,7 +72,7 @@
   keywords: [human-computer interaction, research and innovation, survey, China]
 
 - title: "Influence of familiarity with traffic regulations on delivery riders' e-bike crashes and helmet use: Two mediator ordered logit models"
-  authors: "Wang, X., Chen, J., Quddus, M., <b>Zhou, W.</b>, Shen, M."
+  authors: "Wang, X.*, Chen, J., Quddus, M., <b>Zhou, W.</b>, Shen, M."
   role: coauthor
   status: published
   badge: "AAP"
